@@ -6,6 +6,9 @@ Build a repeatable keyset page and return the exact next cursor. This Blyx workf
 
 Offset pagination on changing data can repeat records. Validate the ordered key and return the final emitted key for the next request. [PostgreSQL, ordered pagination](https://www.postgresql.org/docs/current/queries-limit.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-grebe](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-grebe.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-grebe)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-grebe** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-grebe-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/grebe#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-grebe-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-grebe-starter-0.1.0.zip)
