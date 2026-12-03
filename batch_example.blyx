@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(grebe_batch_header());
+    println!(grebe_batch_record("10,20,30,40\t15.0\t2.0"));
+    println!(grebe_batch_record("1,2\t3.0\t2.0"));
+}
